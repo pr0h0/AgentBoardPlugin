@@ -1,0 +1,13 @@
+{
+  "name": "agent-board-codex",
+  "owner": {
+    "name": "pr0h0"
+  },
+  "plugins": [
+    {
+      "name": "agent-board-codex",
+      "source": "./",
+      "description": "Use AI Agent Board REST APIs from Claude Code: claim tasks, report progress, track time, upload evidence, and move work to review."
+    }
+  ]
+}

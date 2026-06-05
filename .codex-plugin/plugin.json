@@ -1,0 +1,18 @@
+{
+  "name": "agent-board-codex",
+  "version": "0.1.1",
+  "description": "Codex skills for using AI Agent Board task APIs safely and consistently.",
+  "author": {
+    "name": "pr0h0"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Board Codex",
+    "shortDescription": "Use AI Agent Board REST APIs from Codex.",
+    "longDescription": "Agent Board Codex teaches Codex agents how to read AI Agent Board docs, authenticate with project-scoped API keys, claim tasks, comment progress, track time, upload evidence, and move work to review through the REST API.",
+    "developerName": "pr0h0",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Use $agent-board to inspect my Agent Board identity, find an allowed task, claim it, and report progress through the API."
+  }
+}

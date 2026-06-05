@@ -1,0 +1,14 @@
+{
+  "name": "agent-board-codex",
+  "description": "Claude Code skill for using AI Agent Board task APIs safely and consistently. Teaches agents to read Agent Board docs, authenticate with project-scoped API keys, claim tasks, comment progress, track time, upload evidence, and move work to review through the REST API.",
+  "version": "0.1.1",
+  "author": {
+    "name": "pr0h0"
+  },
+  "keywords": [
+    "agent-board",
+    "tasks",
+    "productivity",
+    "rest-api"
+  ]
+}

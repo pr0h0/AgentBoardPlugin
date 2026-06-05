@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Board"
+  short_description: "Use AI Agent Board REST APIs safely."
+  default_prompt: "Use $agent-board to claim a task, update progress, and move it through review."
