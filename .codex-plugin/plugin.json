@@ -1,7 +1,7 @@
 {
   "name": "agent-board-codex",
-  "version": "0.1.1",
-  "description": "Codex skills for using AI Agent Board task APIs safely and consistently.",
+  "version": "0.2.0",
+  "description": "Codex skills for using AI Agent Board task APIs safely and consistently. Includes an MCP server for tool-based access.",
   "author": {
     "name": "pr0h0"
   },

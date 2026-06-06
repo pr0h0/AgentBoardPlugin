@@ -1,0 +1,20 @@
+# AI Agent Board MCP server for OpenAI Codex CLI.
+#
+# 1) Export your credentials in your shell (never commit secrets):
+#      export AGENT_BOARD_BASE_URL="https://your-board.example.com"
+#      export AGENT_BOARD_API_KEY="agb_live_<prefix>_<secret>"
+# 2) Add the block below to ~/.codex/config.toml, fixing the absolute path to
+#    this file's location (e.g. ~/plugins/agent-board-codex or your project's
+#    ./plugins/agent-board-codex).
+# Codex forwards the named environment variables from your shell, so the API key
+# is never stored in this config file.
+
+[mcp_servers.agent-board]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/plugins/agent-board-codex/mcp/agent-board-mcp.mjs"]
+env_vars = ["AGENT_BOARD_BASE_URL", "AGENT_BOARD_API_KEY"]
+
+# Do NOT inline the API key in this file. Keep it in your shell environment and
+# let Codex forward it by name via env_vars above. If your Codex build only
+# supports an inline `env` table, reference the base URL there but still keep the
+# key out of source control (e.g. a separate untracked include).

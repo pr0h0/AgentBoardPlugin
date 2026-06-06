@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "agent-board": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/agent-board-mcp.mjs"],
+      "env": {
+        "AGENT_BOARD_BASE_URL": "${AGENT_BOARD_BASE_URL:-}",
+        "AGENT_BOARD_API_KEY": "${AGENT_BOARD_API_KEY:-}"
+      }
+    }
+  }
+}

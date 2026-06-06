@@ -1,0 +1,16 @@
+{
+  "name": "@agent-board/mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency MCP stdio server exposing the AI Agent Board agent REST API as tools. Never accesses the database \u2014 only the REST API.",
+  "bin": {
+    "agent-board-mcp": "./agent-board-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
